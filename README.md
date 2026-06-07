@@ -8,4 +8,5 @@ git config --global --list
 user.name=xiaomu
 user.email=hxsustc@mail.ustc.edu.cn
 
-暂存区变化，新加
+
+工作区新加
